@@ -1,0 +1,7003 @@
+[
+ {
+  "de": "ab",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ab morgen muss ich arbeiten."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "aber",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin oft im Büro, aber nur für wenige Stunden."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "abfahren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir fahren um zwölf Uhr ab."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Abfahrt",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Vor der Abfahrt rufe ich an."
+  ],
+  "sub": true,
+  "page": 9
+ },
+ {
+  "de": "abgeben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich muss meine Schlüssel abgeben."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "abholen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wann kann ich den Schrank bei dir abholen?",
+   "Wir müssen noch meinen Bruder abholen."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Absender",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Da ist ein Brief für dich ohne Absender."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Achtung",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Achtung! Das dürfen Sie nicht tun."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Adresse",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Können Sie mir seine Adresse sagen?"
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "all-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Alles Gute!",
+   "Das ist alles.",
+   "Sind alle da?",
+   "Alle Freunde kommen.",
+   "Hast du alles?"
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "allein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er kommt allein."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "also",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Also, es ist so: ...",
+   "Er hat Zeit, also muss er uns helfen."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "alt",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie alt sind Sie?",
+   "Sie sehen aber nicht so alt aus.",
+   "Mein Auto ist schon sehr alt.",
+   "Wir wohnen in einem sehr alten Haus.",
+   "Köln ist eine alte Stadt."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Alter",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Alter: 26 Jahre."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "an",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Fahren Sie an der nächsten Straße nach rechts.",
+   "Wir treffen uns am Bahnhof.",
+   "Am nächsten Montag geht es leider nicht."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "anbieten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Was darf ich dir anbieten?"
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Angebot",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Heute sind Sportschuhe im Angebot."
+  ],
+  "sub": true,
+  "page": 9
+ },
+ {
+  "de": "ander-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "WiIlst du diese Jacke?",
+   "– Nein, ich möchte die andere."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "anfangen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hier fängt die Bahnhofstraße an.",
+   "Der Unterricht fängt gleich an."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Anfang",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Sie wohnt am Anfang der Straße.",
+   "Wir machen Anfang Juli Urlaub."
+  ],
+  "sub": true,
+  "page": 9
+ },
+ {
+  "de": "anklicken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Da musst du dieses Wort anklicken."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "ankommen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wann kommt dieser Zug in Hamburg an?"
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Ankunft",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Auf diesem Plan steht nur die Ankunft(-szeit) der",
+   "Züge."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "ankreuzen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Auf dem Formular müssen Sie an mehreren Stellen etwas ankreuzen."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "anmachen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mach bitte das Licht an!"
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "(sich) anmelden",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo kann ich mich anmelden?"
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Anmeldung",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Eine Anmeldung für diesen Kurs ist nicht mehr möglich."
+  ],
+  "sub": true,
+  "page": 9
+ },
+ {
+  "de": "Anrede",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Schreiben Sie auch eine Anrede und einen Gruß."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "anrufen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kann man Sie anrufen?",
+   "Peter ruft kurz seine Freundin an."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Anruf",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Sie bekommt viele Anrufe auf ihrem Handy."
+  ],
+  "sub": false,
+  "page": 9
+ },
+ {
+  "de": "Anrufbeantworter",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Wir sind im Moment nicht da. Sprechen Sie bitte auf den Anrufbeantworter."
+  ],
+  "sub": true,
+  "page": 9,
+  "edited": true
+ },
+ {
+  "de": "Ansage",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Hören Sie die Ansagen."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Anschluss",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "In Mannheim haben Sie Anschluss nach Saarbrücken.",
+   "Ist das die Anmeldung für einen Telefonanschluss?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "an sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Heute Nacht war das Licht an."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "antworten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er antwortet nicht."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Antwort",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Er gibt leider keine Antwort."
+  ],
+  "sub": true,
+  "page": 10
+ },
+ {
+  "de": "Anzeige",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich habe Ihre Anzeige in der Zeitung gelesen."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "(sich) anziehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich muss mich noch anziehen."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Apartment",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Wir haben ein Apartment gemietet."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Apfel",
+  "art": "der",
+  "pl": "-Ä",
+  "ex": [
+   "Ein Pfund Äpfel bitte."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Appetit",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Guten Appetit!"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "arbeiten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo arbeiten Sie?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Arbeit",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Mein Bruder sucht Arbeit."
+  ],
+  "sub": true,
+  "page": 10
+ },
+ {
+  "de": "arbeitslos",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Es gibt bei uns viele Leute, die schon lange arbeitslos sind."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Arbeitsplatz",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "An meinem Arbeitsplatz fehlt ein Drucker."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Arm",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Mein Arm tut weh."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Arzt",
+  "art": "der",
+  "pl": "-Ä, e",
+  "ex": [
+   "Morgen habe ich einen Termin bei meiner Ärztin."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "auch",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin auch Spanier."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "auf",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Kinder spielen auf der Straße.",
+   "Auf Wiedersehen.",
+   "Wie heißt das auf Deutsch?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Aufgabe",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Das ist eine schwere Aufgabe."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "aufhören",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Kurs hört in einer Woche auf.",
+   "Hier hört die Bahnhofstraße auf."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "auf sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Du brauchst den Schlüssel nicht. Die Wohnung ist auf."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "aufstehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich muss immer um vier Uhr aufstehen.",
+   "Soll ich aufstehen?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Aufzug",
+  "art": "der",
+  "pl": "-ü, e",
+  "ex": [
+   "In diesem Haus gibt es keinen Aufzug."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Auge",
+  "art": "das",
+  "pl": "-n",
+  "ex": [
+   "Er hat blaue Augen."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "aus",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er kommt aus Brasilien."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Ausflug",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Morgen machen wir einen Ausflug nach Heidelberg."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "ausfüllen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Füllen Sie bitte dieses Formular aus."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Ausgang",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Wo ist der Ausgang?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Auskunft",
+  "art": "die",
+  "pl": "-ü, e",
+  "ex": [
+   "Können Sie mir eine Auskunft geben?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Ausland",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Fahren Sie ins Ausland?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Ausländer",
+  "art": "der",
+  "pl": "-",
+  "ex": [
+   "SInd Sie Ausländerin?"
+  ],
+  "sub": true,
+  "page": 10
+ },
+ {
+  "de": "ausländisch",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Leider habe ich nur ausländisches Geld."
+  ],
+  "sub": true,
+  "page": 10
+ },
+ {
+  "de": "ausmachen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mach bitte das Licht aus!"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Aussage",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ist die Aussage richtig oder falsch?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "aussehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das sieht schön aus."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "aus sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Licht ist aus.",
+   "Die Schule ist aus."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "aussteigen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo muss ich aussteigen?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Ausweis",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Hier ist mein Ausweis."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "(sich) ausziehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Zieh die Schuhe aus, bitte!"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Auto",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Er kommt mit dem Auto."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Autobahn",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Wo geht‘s hier bitte zur Autobahn?"
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Automat",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Die Fahrkarten gibt es nur am Automaten."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "automatisch",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Du musst nichts machen. Das geht automatisch."
+  ],
+  "sub": false,
+  "page": 10
+ },
+ {
+  "de": "Baby",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Mein Kind ist noch ein Baby."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bäckerei",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Ich geh mal schnell zur Bäckerei."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bad",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wir haben kein großes Bad."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "baden",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bade nicht so gern, ich dusche lieber."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bahn",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wir fahren lieber mit der Bahn.",
+   "Ich nehme die nächste Bahn."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bahnhof",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Komme ich hier zum Bahnhof?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bahnsteig",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Auf welchem Bahnsteig fährt der Zug?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bald",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich komme bald."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Balkon",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Die Wohnung hat auch einen kleinen Balkon."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Banane",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Drei Bananen, bitte!"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bank",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Bank schließt schon um vier Uhr.",
+   "Er sitzt im Park auf einer Bank und liest."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bar",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Muss ich bar zahlen oder geht‘s auch mit Karte?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bauch",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Seit gestern tut mir der Bauch weh."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Baum",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Vorsicht, fahr nicht an den Baum!"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Beamte",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Fragen Sie die Beamtin an Schalter acht!"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bedeuten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Was bedeutet das Wort?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "beginnen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Spiel beginnt um 15.30 Uhr."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bei",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Offenbach liegt bei Frankfurt.",
+   "Ich wohne bei meinen Eltern.",
+   "Bei uns regnet es heute.",
+   "Er arbeitet bei der Polizei."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "beide",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Beide Eltern arbeiten.",
+   "Wir kommen beide."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bein",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Mein rechtes Bein tut weh."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Beispiel",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Kannst du mir ein Beispiel sagen?",
+   "zum Beispiel/z. B. Viele meiner Verwandten, z. B. meine beiden",
+   "Brüder, arbeiten auch hier."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bekannt",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Picasso ist sehr bekannt."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bekannte",
+  "art": "der/die",
+  "pl": "-n",
+  "ex": [
+   "Ein Bekannter von mir heißt Klaus."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bekommen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Haben Sie meinen Brief bekommen?",
+   "Was bekommen Sie?",
+   "Dieses Medikament bekommen Sie in der Apotheke."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "benutzen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Aufzüge bitte nicht benutzen!"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Beruf",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Was sind Sie von Beruf?",
+   "Was ist Ihr Beruf?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "besetzt",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Nummer ist immer besetzt.",
+   "Der Platz ist besetzt."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "besichtigen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich möchte gern den Dom besichtigen."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "besser",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Es geht mir schon besser."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "best-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Am besten treffen wir uns morgen."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bestellen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir möchten bestellen, bitte.",
+   "Dieses Buch haben wir nicht – sollen wir es für Sie bestellen?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "besuchen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Darf ich dich besuchen?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bett",
+  "art": "das",
+  "pl": "-en",
+  "ex": [
+   "Wir brauchen noch ein Kinderbett."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "bezahlen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo muss ich bezahlen?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bier",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Noch ein Bier bitte."
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Bild",
+  "art": "das",
+  "pl": "-er",
+  "ex": [
+   "Hast du ein Bild von deinem Sohn?"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "billig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Jacke kostet nur 10 Euro! Die ist aber billig!"
+  ],
+  "sub": false,
+  "page": 11
+ },
+ {
+  "de": "Birne",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ein Kilo Birnen, bitte!"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "bis",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich fahre nur bis Stuttgart.",
+   "Ich warte bis morgen."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "bisschen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich spreche Englisch, Französisch und ein bisschen",
+   "Deutsch."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "bitte",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Eine Tasse Kaffee, bitte!",
+   "Sprechen Sie bitte leise!"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Bitte",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich habe noch eine Bitte."
+  ],
+  "sub": true,
+  "page": 12
+ },
+ {
+  "de": "bitten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Darf ich Sie um etwas bitten?"
+  ],
+  "sub": true,
+  "page": 12
+ },
+ {
+  "de": "bitter",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Kaffee schmeckt bitter."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "bleiben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bleibe heute zu Hause.",
+   "Wir bleiben nur bis morgen."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Bleistift",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Hast du einen Bleistift?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Blick",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Von diesem Hotel hat man einen guten Blick auf den",
+   "Rhein."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Blume",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Gefallen dir die Blumen?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Bogen",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Schreiben Sie Ihre Lösungen bitte auf den Antwortbogen."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "böse",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie ist böse auf mich."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "brauchen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Brauchst du die Zeitung noch?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "breit",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie breit ist der Schrank?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Brief",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Haben Sie einen Brief für mich?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Briefmarke",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Kaufst du bitte Briefmarken bei der Post."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "bringen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Bringen Sie mir bitte noch einen Kaffee!",
+   "Wir müssen ihn zum Arzt bringen."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Brot",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Haben Sie auch Weißbrot?",
+   "Nimm noch ein paar Brote für die Fahrt mit."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Brötchen",
+  "art": "das",
+  "pl": "–",
+  "ex": [
+   "Möchtest du Brötchen zum Frühstück?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Bruder",
+  "art": "der",
+  "pl": "-ü",
+  "ex": [
+   "Sein Bruder arbeitet auch hier."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Buch",
+  "art": "das",
+  "pl": "-ü, er",
+  "ex": [
+   "Gute Bücher sind oft sehr teuer.",
+   "In diesem Wörterbuch finden Sie mehr als 20.000 Wörter."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Buchstabe",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Diesen Buchstaben gibt es in meiner Sprache nicht."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "buchstabieren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Bitte buchstabieren Sie Ihren Namen."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Bus",
+  "art": "der",
+  "pl": "-se",
+  "ex": [
+   "Wann kommt der nächste Bus?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Butter",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Für mich bitte ein Brötchen mit Butter und Käse."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Café",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Sollen wir uns im Café treffen?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "CD",
+  "art": "die",
+  "pl": "-s",
+  "ex": [
+   "Bring bitte deine Lieblings-CD mit."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Chef",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Wir haben eine neue Chefin."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "circa/ca.",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Von Mainz nach Frankfurt sind es circa fünfzig",
+   "Kilometer."
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Computer",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Wann bekommst du deinen neuen Computer?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "da",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Da hinten ist er ja.",
+   "Wir sprechen gerade über Paul. Da kommt er ja gerade.",
+   "Ich nehme das da.",
+   "Ist Herr Klein schon da?"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "Dame",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Damen (an der Toilette)",
+   "Sehr geehrte Damen und Herren!"
+  ],
+  "sub": false,
+  "page": 12
+ },
+ {
+  "de": "daneben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Du kennst doch die Post. Daneben ist die Bank."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "danken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich danke Ihnen für die Einladung."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Dank",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Vielen Dank!",
+   "Herzlichen Dank!"
+  ],
+  "sub": true,
+  "page": 13
+ },
+ {
+  "de": "danke",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Soll ich Ihnen helfen? - Nein, danke!"
+  ],
+  "sub": true,
+  "page": 13
+ },
+ {
+  "de": "dann",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich muss noch schnell zur Post, dann komme ich."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Datum",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Bitte schreiben Sie noch das Datum auf das Formular."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "dauern",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie lange dauert der Film?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "dein-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ist das dein Auto?",
+   "Ist das deins?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "denn",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich kann nicht kommen, denn ich bin krank."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "der, die, das",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich nehme das da."
+  ],
+  "sub": false,
+  "page": 13,
+  "edited": true
+ },
+ {
+  "de": "dich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Blumen sind für dich."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "dies-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich nehme lieber diesen Kuchen."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "dir",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Gefallen dir die Blumen?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Disco",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Heute abend gehen wir in die Disco tanzen."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Doktor",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Meine Tochter ist krank. Wir gehen zum Doktor."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Doppelzimmer",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wollen Sie ein Doppelzimmer oder ein Einzelzimmer?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Dorf",
+  "art": "das",
+  "pl": "-ö, er",
+  "ex": [
+   "Meine Familie lebt in einem Dorf."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "dort, -her, -hin",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Deine Tasche kannst du dorthin stellen.",
+   "Dort ist unser Haus."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "draußen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wollen wir draußen sitzen?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "drucken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Bitte drucke das Formular für mich."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Drucker",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Mein Drucker ist kaputt."
+  ],
+  "sub": true,
+  "page": 13
+ },
+ {
+  "de": "drücken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Drück hier, dann geht der Computer an."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "durch",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Am besten gehen Sie durch die Breite Straße."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Durchsage",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich habe die Durchsage nicht verstanden."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "dürfen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie dürfen hier nicht rauchen.",
+   "Darf ich Sie zu einem Kaffee einladen?",
+   "Es darf nicht mehr als 15 Euro kosten."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Durst",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Hast du etwas zu trinken? Ich habe großen Durst."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "(sich) duschen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bade nicht so gern, ich dusche lieber."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Dusche",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Unsere Wohnung hat nur eine Dusche."
+  ],
+  "sub": true,
+  "page": 13
+ },
+ {
+  "de": "Ecke",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "An der nächsten Ecke links."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Ehefrau / Ehemann",
+  "art": "die / der",
+  "pl": "-en / -ä, er",
+  "ex": [
+   "Das ist mein (Ehe-) Mann/meine (Ehe-) Frau."
+  ],
+  "sub": false,
+  "page": 13,
+  "edited": true
+ },
+ {
+  "de": "Ei",
+  "art": "das",
+  "pl": "-er",
+  "ex": [
+   "Möchtest du ein Ei zum Frühstück?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "eilig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hast du es eilig?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "ein-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich nehme ein Bier. Willst du auch eins?",
+   "Ist hier einer, der das kann?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "einfach",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Prüfung ist ganz einfach.",
+   "Hin und zurück? – Nein, bitte nur einfach.",
+   "Ich brauche nur ein einfaches Zimmer."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Eingang",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Der Eingang ist um die Ecke."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "einkaufen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich muss noch für morgen einkaufen."
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "einladen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Darf ich Sie zu einem Kaffee einladen?"
+  ],
+  "sub": false,
+  "page": 13
+ },
+ {
+  "de": "Einladung",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Danke für die Einladung!"
+  ],
+  "sub": true,
+  "page": 13
+ },
+ {
+  "de": "einmal",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Diese Prüfung mache ich nicht noch einmal."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "einsteigen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Schnell, steig ein, der Zug fährt gleich."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Eintritt",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Der Preis für den Eintritt ist 5 Euro."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Einzelzimmer",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Haben Sie noch ein Einzelzimmer?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Eltern",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "Meine Eltern leben in Spanien."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "E-Mail",
+  "art": "die",
+  "pl": "-s",
+  "ex": [
+   "Ich habe Ihre E-Mail nicht bekommen."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Empfänger",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Auf dem Brief steht dein Name, also bist du der",
+   "Empfänger."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "empfehlen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Welchen Wein können Sie mir empfehlen?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "enden",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Straße endet hier."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Ende",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Sie wohnt am Ende der Straße.",
+   "Er bekommt sein Geld am Ende des Monats."
+  ],
+  "sub": true,
+  "page": 14
+ },
+ {
+  "de": "entschuldigen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Entschuldigen Sie bitte!"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Entschuldigung",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Entschuldigung! – Bitte."
+  ],
+  "sub": true,
+  "page": 14
+ },
+ {
+  "de": "er",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er heißt Ali."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Ergebnis",
+  "art": "das",
+  "pl": "-se",
+  "ex": [
+   "Das Ergebnis des Tests bekommen Sie in zwei Wochen."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "erklären",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kannst du mir das erklären?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "erlauben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Rauchen ist hier nicht erlaubt."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Erwachsene",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Dieser Film ist nur für Erwachsene."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "erzählen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir müssen euch etwas erzählen!"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "es",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Es regnet."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "essen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Was gibt es zu essen?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Essen",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das Essen ist heute sehr gut."
+  ],
+  "sub": true,
+  "page": 14
+ },
+ {
+  "de": "euer",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Euer Kurs beginnt heute."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "fahren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich fahre mit dem Auto zur Arbeit."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Fahrer",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Bitte nicht mit dem Fahrer sprechen!"
+  ],
+  "sub": true,
+  "page": 14
+ },
+ {
+  "de": "Fahrkarte",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Hast du schon eine Fahrkarte?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Fahrrad",
+  "art": "das",
+  "pl": "-ä, er",
+  "ex": [
+   "Fährst du mit dem Fahrrad oder mit dem Auto?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "falsch",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das ist falsch."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Familie",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Meine Familie lebt in Spanien."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Familienname",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Meine Familiennamen sind García González."
+  ],
+  "sub": true,
+  "page": 14
+ },
+ {
+  "de": "Familienstand",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Bei „Familienstand“ musst du „ledig“ ankreuzen."
+  ],
+  "sub": true,
+  "page": 14
+ },
+ {
+  "de": "Farbe",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Die Farbe gefällt mir gut."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Fax",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Schicken Sie uns einfach ein Fax!"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Feier-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "z. B. Feierabend, Feiertag",
+   "Am Montag ist Feiertag."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "feiern",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir feiern heute meinen Geburtstag."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "fehlen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Herr Müller ist nicht da, er fehlt schon seit drei Tagen.",
+   "Was fehlt Ihnen?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Fehler",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Diesen Fehler mache ich immer."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "fernsehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wollen wir heute Abend mal fernsehen?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "fertig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Bist du fertig?",
+   "Ist mein Auto schon fertig?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Feuer",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Haben Sie Feuer?"
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Fieber",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Mein Mann hat noch immer Fieber."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Film",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Ich möchte gern diesen Film sehen."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "finden",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir müssen den Schlüssel finden."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Firma",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Er arbeitet jetzt bei einer anderen Firma."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Fisch",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Ich esse gern Fisch. Fleisch mag ich nicht."
+  ],
+  "sub": false,
+  "page": 14
+ },
+ {
+  "de": "Flasche",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Eine Flasche Bier, bitte."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Fleisch",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Fleisch mag ich nicht."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "fliegen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich fliege nicht gern. Deshalb fahre ich mit dem Zug."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "abfliegen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wann fliegst du ab?"
+  ],
+  "sub": true,
+  "page": 15
+ },
+ {
+  "de": "Abflug",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Der Abflug ist um 11.20 Uhr."
+  ],
+  "sub": true,
+  "page": 15
+ },
+ {
+  "de": "Flughafen",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Kannst du mich zum Flughafen bringen?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Flugzeug",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das Flugzeug aus Berlin kommt heute später an."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Formular",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Sie müssen dieses Formular ausfüllen."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Foto",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Darf ich ein Foto machen?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "fragen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er möchte Sie etwas fragen. Wann kommen Sie?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Frage",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich habe eine Frage."
+  ],
+  "sub": true,
+  "page": 15
+ },
+ {
+  "de": "Frau",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Das ist Frau Becker.",
+   "Guten Tag, Frau Schmitt!",
+   "Hier arbeiten mehr Frauen als Männer."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "frei",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ist der Platz noch frei?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Freizeit",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "In meiner Freizeit spiele ich oft Fußball."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "fremd",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das weiß ich nicht; ich bin fremd hier."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "(sich) freuen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich freue mich auf den Urlaub."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Freund",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Das ist ein Freund von mir.",
+   "Das ist meine Freundin."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "früher",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Früher waren wir oft zusammen im Kino."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "frühstücken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Am Sonntag frühstücke ich gern im Bett."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Frühstück",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Möchtest du ein Ei zum Frühstück?"
+  ],
+  "sub": true,
+  "page": 15
+ },
+ {
+  "de": "Führung",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Führung durch das Haus beginnt in 3 Minuten."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "für",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das ist für Sie.",
+   "Das ist der Schlüssel für die Haustür.",
+   "Das ist das Brot für morgen."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Fuß",
+  "art": "der",
+  "pl": "-ü, e",
+  "ex": [
+   "Der linke Fuß tut mir weh."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Fußball",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Spielt ihr gerne Fußball?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Garten",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Wir haben leider keinen Garten."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Gast",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Am Wochenende haben wir mehrere Gäste."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "geben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kannst du mir bitte deinen Kugelschreiber geben?",
+   "Es gibt keine Karten mehr."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "geboren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin in Zagreb geboren."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Geburtsjahr",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das Geburtsjahr Ihres Sohnes, bitte?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Geburtsort",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Bitte schreiben Sie Ihren Geburtsort auf das Formular."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Geburtstag",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Herzlichen Glückwunsch zum Geburtstag!"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "gefallen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das gefällt mir."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "gegen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Fahr nicht gegen den Baum!",
+   "Ich bin gegen diese Lösung.",
+   "Wer spielt gegen wen?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "gehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich weiß nicht, wie das geht.",
+   "Wie geht‘s?",
+   "Jetzt muss ich (aber) leider gehen.",
+   "Ich muss zum Arzt gehen.",
+   "Das geht nicht!"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "gehören",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wem gehört das?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Geld",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Hast du noch Geld?"
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Gemüse",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Gemüse brauchen wir auch noch."
+  ],
+  "sub": false,
+  "page": 15
+ },
+ {
+  "de": "Gepäck",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wollen Sie Ihr Gepäck mitnehmen?"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gerade",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Da kommt er ja gerade."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "geradeaus",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Gehen Sie immer geradeaus!"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gern(e)",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich gehe gerne einkaufen."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Geschäft",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Die Geschäfte schließen um 18.30 Uhr."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Geschenk",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Danke für das schöne Geschenk."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Geschwister",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "Ich habe leider keine Geschwister."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Gespräch",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Das Gespräch mit Frau Kunz ist um 14 Uhr."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gestern",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Gestern war ich krank."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gestorben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Meine Frau ist gestern gestorben."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Getränk",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Mein Lieblingsgetränk ist Tomatensaft."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Gewicht",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Bei „Gewicht“ schreibst du: 62 Kilo."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gewinnen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wer gewinnt das Spiel?"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Glas",
+  "art": "das",
+  "pl": "-ä, er",
+  "ex": [
+   "Bitte noch ein Glas Wein!",
+   "Wir brauchen noch drei Gläser."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "glauben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie können mir glauben, es ist so.",
+   "Ich glaube, er kommt gleich."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gleich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das ist mir gleich.",
+   "Das ist der gleiche Preis.",
+   "Ich komme gleich."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Gleis",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Der ICE nach Berlin hält heute an Gleis 12."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Glück",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Viel Glück!"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "glücklich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Meine Kinder sind glücklich verheiratet."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Glückwunsch",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Herzlichen Glückwunsch zum Geburtstag."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Grad (Celsius)",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Heute haben wir dreißig Grad."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gratulieren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich gratuliere dir!"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "grillen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Heute grillen wir im Garten."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "groß",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mein Bruder und ich sind gleich groß.",
+   "Frankfurt ist eine große Stadt."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Größe",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Haben Sie das auch in Größe 40?"
+  ],
+  "sub": true,
+  "page": 16
+ },
+ {
+  "de": "Großeltern",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "Meine Großeltern leben in Japan."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Großmutter",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Meine Großmutter heißt Eva."
+  ],
+  "sub": true,
+  "page": 16
+ },
+ {
+  "de": "Großvater",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Mein Großvater ist schon 80."
+  ],
+  "sub": true,
+  "page": 16
+ },
+ {
+  "de": "Gruppe",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Die erste Gruppe beginnt um 16 Uhr."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Gruß",
+  "art": "der",
+  "pl": "-ü, e",
+  "ex": [
+   "Viele Grüße an Ihre Frau.",
+   "Mit freundlichen Grüßen"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gültig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Pass ist nicht mehr gültig."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "günstig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Dort gibt es günstige Angebote."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "gut",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das finde ich gut.",
+   "Ich komme um 13 Uhr. – Gut!",
+   "Guten Morgen!",
+   "Ein gutes neues Jahr!",
+   "Guten Appetit!"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Haar",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Sie hat lange Haare."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "haben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich habe ein neues Auto."
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Hähnchen",
+  "art": "das",
+  "pl": "-",
+  "ex": [
+   "Ein Hähnchen mit Pommes bitte!"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Halbpension",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Möchten Sie Vollpension oder Halbpension?"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "Halle",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wir treffen uns in Halle B"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "hallo",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hallo Inge! Wie geht’s?"
+  ],
+  "sub": false,
+  "page": 16
+ },
+ {
+  "de": "halten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Dieser Zug hält nicht in Rüdesheim."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Haltestelle",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "An der nächsten Haltestelle müssen Sie aussteigen."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hand",
+  "art": "die",
+  "pl": "-ä, e",
+  "ex": [
+   "Er gibt mir die Hand."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Handy",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "In der Schule bitte die Handys ausmachen!"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Haus",
+  "art": "das",
+  "pl": "-ä, er",
+  "ex": [
+   "In welchem Haus wohnst du?",
+   "Ich gehe jetzt nach Hause.",
+   "Paul ist nicht zu Hause."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hausaufgabe",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Kannst du mir bei den Hausaufgaben helfen?"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hausfrau / Hausmann",
+  "art": "die / der",
+  "pl": "-en",
+  "ex": [
+   "Die Hausfrau/der Hausmann wäscht, kocht und kauft ein."
+  ],
+  "sub": false,
+  "page": 17,
+  "edited": true
+ },
+ {
+  "de": "Heimat",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Ich komme aus der Schweiz. Das ist meine Heimat."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "heiraten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Meine Schwester heiratet einen Japaner."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "heißen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich heiße Charlotte Meier.",
+   "Wie heißt das auf Deutsch?"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "helfen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Können Sie mir helfen, bitte?"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "hell",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Im Sommer ist es bis 21 Uhr hell."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Herd",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "In der neuen Küche fehlt noch der Herd."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Herr",
+  "art": "der",
+  "pl": "-en",
+  "ex": [
+   "Guten Tag, Herr Sommer!"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "herzlich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Herzlichen Glückwunsch!"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "heute",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Heute ist ein schöner Tag."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "hier",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hier ist 06131-553221, Pamela Linke.",
+   "Hier wohne ich."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hilfe",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Hilfe! Bitte helfen Sie mir!",
+   "Brauchen Sie meine Hilfe?"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "hinten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Tür zum Aussteigen ist hinten."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hobby",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Meine Hobbys sind Wandern und Schwimmen."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "hoch",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Mount Everest ist 8.880 Meter hoch."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hochzeit",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Zur dieser Hochzeit kommen mehr als fünfzig Gäste."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "holen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich hole zwei Flaschen Wasser aus der Küche."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "hören",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hör mal! Was ist das?",
+   "Ich habe das Lied schon mal gehört."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hotel",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Im Urlaub sind wir in einem Hotel am Meer."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hund",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Der Hund ist noch jung."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Hunger",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich habe Hunger! Wann ist das Essen fertig?"
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "ich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich heiße Veronika."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "ihr/ihm/ihn",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Gib ihr/ihm bitte das Buch.",
+   "Ruf ihn bitte an."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "immer",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Frau Bast kommt immer zu spät."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "in",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich wohne in Wiesbaden.",
+   "Der Zug kommt in fünf Minuten.",
+   "Frau Rausch arbeitet in einem Geschäft.",
+   "Komm, wir gehen ins Kino."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Information",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Wenn Sie Fragen haben, gehen Sie zur Information.",
+   "Wir haben hier wichtige Informationen für Sie."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "international",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Unser Deutschkurs ist international: Silvana kommt aus Italien, Conchi aus Spanien, Yin aus China ..."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "Internet",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das findest du im Internet."
+  ],
+  "sub": false,
+  "page": 17
+ },
+ {
+  "de": "ja",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sind Sie Herr Watanabe? – Ja."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Jacke",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Zieh dir eine Jacke an. Es ist kalt."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "jed-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Blumen kannst du in jedem Bahnhof kaufen."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "jetzt",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Jetzt machen wir eine Pause."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Job",
+  "art": "der",
+  "pl": "-s",
+  "ex": [
+   "Jenny hat einen neuen Job bei der Post."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Jugendliche",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Viele Jugendliche kaufen gern ein."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "jung",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Claudia ist 21. – Was? Noch so jung?"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Junge",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Ich habe zwei Kinder. Einen Jungen und ein Mädchen."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kaffee",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Zum Frühstück trinke ich immer Kaffee."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kaputt",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Glas war teuer. Es geht sehr leicht kaputt."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Karte",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich schreibe meinen Bekannten eine Karte aus dem",
+   "Urlaub.",
+   "Wollen wir Karten spielen?",
+   "Ich möchte auch etwas essen. Bringen Sie mir die Karte, bitte.",
+   "(Kredit)-Karte, -n Kann ich auch mit Karte (be-) zahlen?"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kartoffel",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Für Pommes frites braucht man Kartoffeln."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kasse",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Zahlen Sie bitte an der Kasse."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kaufen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Tim kauft sich ein neues Auto."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Es gibt keine Eintrittskarten mehr."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kennen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kennen Sie diese Frau? – Nein, leider nicht."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kennenlernen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir sind neu hier. Wir möchten Sie kennenlernen."
+  ],
+  "sub": true,
+  "page": 18
+ },
+ {
+  "de": "Kind",
+  "art": "das",
+  "pl": "-er",
+  "ex": [
+   "Wie viele Kinder haben Sie?"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kindergarten",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Die kleine Laura geht schon in den Kindergarten."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kino",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Wir sehen heute Abend im Kino einen schönen Film."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kiosk",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Am Kiosk bekommen Sie Getränke, Zigaretten und",
+   "Zeitungen."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "klar",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kommst du mit? – Klar!"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Klasse",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "In unserer Klasse sind fünfundzwanzig Schüler.",
+   "Im Zug fahre ich immer 2. Klasse."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kleidung",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wo finde ich Kleidung? – Jacken im ersten, Jeans im zweiten Stock."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "klein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Eltville ist eine kleine Stadt am Rhein."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kochen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Herr Georgi kann gut kochen."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Koffer",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Ist das Ihr Koffer?"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kollege",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Wie heißt die neue Kollegin?"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kommen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Woher kommen Sie? – Aus Frankreich.",
+   "Kommst du mit ins Schwimmbad?"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "können",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich kann Deutsch und Russisch.",
+   "Können Sie mir helfen?"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Konto",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das Geld überweisen wir am ersten März auf Ihr Konto."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kopf",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Mein Kopf tut weh!"
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kosten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie viel kostet das? – 10 Euro."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "krank",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich kann heute nicht zur Arbeit kommen, ich bin krank und liege im Bett."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "kriegen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich kriege 15 Euro in der Stunde für meine Arbeit."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Küche",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Der neue Herd kommt in die Küche."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kuchen",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich nehme ein Stück Kuchen."
+  ],
+  "sub": false,
+  "page": 18
+ },
+ {
+  "de": "Kugelschreiber",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Hast du einen Kugelschreiber für mich?"
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Kühlschrank",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Haben wir noch Milch? – Ja, im Kühlschrank."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "kulturell",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin kulturell interessiert. Ich gehe oft ins Museum."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "sich kümmern",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Jede Mutter kümmert sich um ihre kleinen Kinder."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Kunde",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Einen Moment, bitte. Ich habe eine Kundin."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Kurs",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Der Deutschkurs geht bis zum Sommer."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "kurz",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ricardo hat kurzes Haar."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lachen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Kinder lachen viel."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Laden",
+  "art": "der",
+  "pl": "-ä",
+  "ex": [
+   "Im Buchladen können Sie Bücher kaufen."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Land",
+  "art": "das",
+  "pl": "-ä, er",
+  "ex": [
+   "Italien ist ein schönes Land."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lang",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Jeans ist zu lang."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lange",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie lange fährt der Zug von Hamburg nach Berlin?"
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "langsam",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Könnten Sie bitte etwas langsamer sprechen?"
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "laufen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich möchte nicht Auto fahren, ich möchte laufen."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "laut",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Nicht so laut! Das Baby schläft."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "leben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie lebt bei ihrer Schwester.",
+   "Ihre Eltern leben nicht mehr."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Leben",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das Leben in diesem Land ist teuer."
+  ],
+  "sub": true,
+  "page": 19
+ },
+ {
+  "de": "Lebensmittel",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "Lebensmittel bekommen Sie im Supermarkt."
+  ],
+  "sub": true,
+  "page": 19,
+  "edited": true
+ },
+ {
+  "de": "ledig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sind Sie verheiratet? – Nein. Ledig."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "legen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Legen Sie das Buch auf den Tisch."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Lehrer",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Unsere Deutschlehrerin heißt Frau Müller."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "leicht",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Koffer ist leicht.",
+   "Deutsch ist nicht leicht."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "leider",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Leider kann ich nicht kommen. Ich muss zum Arzt."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "leise",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Seid leise. Die anderen schlafen schon."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lernen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie lange lernen Sie schon Deutsch?"
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lesen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich lese ein Buch von García Márquez."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "letzt-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Morgen ist der letzte Kurstag."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Leute",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "In der Disko sind viele Leute."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Licht",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wo macht man hier das Licht an?"
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lieb-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Liebe Susanne, lieber Hans,"
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lieben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich liebe dich!"
+  ],
+  "sub": true,
+  "page": 19
+ },
+ {
+  "de": "lieber",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie fährt lieber mit der Bahn."
+  ],
+  "sub": true,
+  "page": 19
+ },
+ {
+  "de": "Lieblings-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mein Lieblingsfilm ist „Schwarze Augen“."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Lied",
+  "art": "das",
+  "pl": "-er",
+  "ex": [
+   "Welches ist dein Lieblingslied?"
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "liegen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Um neun Uhr liegt Judith noch im Bett.",
+   "Frankfurt liegt am Main."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "links",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Gehen Sie die nächste Straße links."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Lkw",
+  "art": "der",
+  "pl": "-s",
+  "ex": [
+   "Dieser Lastkraftwagen ist sehr groß."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Lokal",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "In unserer Straße gibt es ein neues Lokal."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Lösung",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Die Lösung ist ganz einfach."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "lustig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Frau Mertens ist lustig. Sie lacht immer."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "machen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Was machst du heute Abend?",
+   "Ich muss jetzt das Essen machen.",
+   "Das macht 5 Euro 95.",
+   "Das macht nichts."
+  ],
+  "sub": false,
+  "page": 19
+ },
+ {
+  "de": "Mädchen",
+  "art": "das",
+  "pl": "–",
+  "ex": [
+   "Familie Kurz bekommt ein Baby. – Junge oder Mädchen?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "man",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hier darf man nicht rauchen."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Mann",
+  "art": "der",
+  "pl": "-ä, er",
+  "ex": [
+   "Mein Mann arbeitet bei der Polizei."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "männlich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kreuzen Sie bitte an: „weiblich“ oder „männlich“."
+  ],
+  "sub": true,
+  "page": 20
+ },
+ {
+  "de": "Maschine",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Die Waschmaschine ist günstig."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Meer",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wir machen Urlaub am Meer."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mehr",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Dieses Auto kostet 1.000 Euro mehr als das andere."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mein Vater ist Arzt."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "meist-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die meisten Norddeutschen sind sehr groß."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Mensch",
+  "art": "der",
+  "pl": "-en",
+  "ex": [
+   "Die Menschen sind hier anders als bei uns."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mieten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich möchte ein Auto mieten."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Miete",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Miete für diese Wohnung ist 600 Euro."
+  ],
+  "sub": true,
+  "page": 20
+ },
+ {
+  "de": "Milch",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Milch steht im Kühlschrank."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mit",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Trinken Sie den Kaffee mit Milch?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mitbringen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich gehe einkaufen. Soll ich dir was mitbringen?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mitkommen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich gehe ins Kino. Kommst du mit?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mitmachen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Warum macht ihr nicht mit?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mitnehmen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Nehmen wir meine Schwester ins Kino mit?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Mitte",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Der Lehrer steht in der Mitte des Klassenzimmers."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Möbel",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "Sind die Möbel neu?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "möchten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Was möchten Sie trinken?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "mögen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Magst du Kaffee oder Tee?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "möglich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mit dieser Fahrkarte ist die Fahrt ab 9 Uhr möglich."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Moment",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Moment mal bitte!",
+   "Einen Moment bitte."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "morgen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Morgen beginnt die Schule um 10 Uhr."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "müde",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin müde. Ich gehe schlafen."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Mund",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Öffnen Sie den Mund."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "müssen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich muss jeden Tag von 8 Uhr bis 18 Uhr arbeiten."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Mutter",
+  "art": "die",
+  "pl": "-ü",
+  "ex": [
+   "Frau Berghäuser ist die Mutter von Michaela."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "nach",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich gehe jetzt nach Hause.",
+   "Ich fliege nach München.",
+   "Es ist schon 5 nach 12."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "nächst-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sehen wir uns nächste Woche?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "Name",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Mein Name ist Thomas Schmidt.",
+   "Mein Vorname ist Thomas; Schmidt ist der Familienname."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "nehmen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Heute gibt es Hähnchen. Das nehme ich.",
+   "Ich nehme den Bus."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "nein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Fährst du auch nach München? – Nein, ich habe keine",
+   "Zeit."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "neu",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin der neue Kollege.",
+   "Wir haben eine neue Wohnung."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "nicht",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das stimmt nicht.",
+   "Das ist doch schön, nicht?"
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "nichts",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das macht nichts.",
+   "Hier kaufe ich nichts. Der Laden gefällt mir nicht."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "nie",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er kommt nie pünktlich."
+  ],
+  "sub": false,
+  "page": 20
+ },
+ {
+  "de": "noch",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Vielleicht kommt er noch.",
+   "Wir warten noch fünf Minuten.",
+   "Ich habe noch 20 Euro."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "normal",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "75 kg. Sein Gewicht ist normal."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Nummer",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Sie haben Zimmer Nummer zwölf.",
+   "Welche Hausnummer haben Sie?",
+   "Können Sie mir Ihre Nummer geben?"
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "nur",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich möchte nur ein Glas Wasser."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "oben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich wohne oben."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Obst",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Im Sommer ist das Obst billig."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "oder",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wann können Sie kommen – heute oder morgen?"
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "öffnen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich öffne die Tür.",
+   "geöffnet Der Laden ist samstags bis 16.00 Uhr geöffnet."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "oft",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Petra treffe ich oft."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "ohne",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ohne Geld kann er nichts kaufen."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Öl",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Den Salat machen wir ohne Öl."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Oma",
+  "art": "die",
+  "pl": "-s",
+  "ex": [
+   "Meine Oma ist schon tot."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Opa",
+  "art": "der",
+  "pl": "-s",
+  "ex": [
+   "Mein Opa heißt Hans."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Ordnung",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Das ist in Ordnung."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Ort",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Der Ort liegt am Meer."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Papier",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Hier sind Papier und Bleistift."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Papiere",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "Haben Sie Ihre Papiere dabei?"
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Partner / Partnerin",
+  "art": "der / die",
+  "pl": "- / -nen",
+  "ex": [
+   "Sie ist meine Partnerin."
+  ],
+  "sub": false,
+  "page": 21,
+  "edited": true
+ },
+ {
+  "de": "Party",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Heute Abend machen wir eine Party."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Pass",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Im Hotel brauchst du deinen Pass."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Pause",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Von 12.00 bis 12.30 Uhr haben wir Mittagspause."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Plan",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Ich kaufe mir einen Stadtplan."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Platz",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Tut mir leid, der Platz ist besetzt.",
+   "Bitte nehmen Sie Platz!",
+   "Ich wohne Messeplatz 5."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Polizei",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Holen Sie die Polizei!"
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Pommes frites",
+  "art": "die",
+  "pl": "(pl.)",
+  "ex": [
+   "Die Kinder essen Hähnchen mit Pommes frites."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Post",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wo ist die Post, bitte?",
+   "Ist Post da?"
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Postleitzahl",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wie ist Ihre Postleitzahl?"
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Praktikum",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Ich mache ein Praktikum bei Siemens."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Praxis",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Praxis ist ab acht Uhr geöffnet."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Preis",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Die Preise sind hoch."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Problem",
+  "art": "das",
+  "pl": "-e",
+  "ex": [
+   "Mein Problem ist die Sprache."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Prospekt",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Bitte schicken Sie mir einen Prospekt von Ihrem Hotel."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Prüfung",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Prüfung ist am Montag um 8.00 Uhr."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "pünktlich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Bus fährt pünktlich um acht Uhr.",
+   "Herr Müller ist immer pünktlich."
+  ],
+  "sub": false,
+  "page": 21
+ },
+ {
+  "de": "Rad fahren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Kind kann schon Rad fahren."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "rauchen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich rauche nicht."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Raum",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Der Unterricht ist in Raum 332."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Rechnung",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Die Rechnung, bitte."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "rechts",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Schillerstraße ist hier rechts."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "regnen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Heute regnet es."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Regen",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Bei diesem Regen gehe ich nicht raus."
+  ],
+  "sub": true,
+  "page": 22
+ },
+ {
+  "de": "Reis",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich esse gern Reis."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "reisen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich reise gern."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Reise",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wir machen eine Reise nach Österreich."
+  ],
+  "sub": true,
+  "page": 22
+ },
+ {
+  "de": "Reisebüro",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Mein Mann arbeitet im Reisebüro."
+  ],
+  "sub": true,
+  "page": 22
+ },
+ {
+  "de": "Reiseführer",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich kaufe mir einen Reiseführer von Berlin.",
+   "Unser Reiseführer heißt Peter."
+  ],
+  "sub": true,
+  "page": 22
+ },
+ {
+  "de": "reparieren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er hat das Fahrrad repariert."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Reparatur",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Reparatur ist sehr teuer."
+  ],
+  "sub": true,
+  "page": 22
+ },
+ {
+  "de": "Restaurant",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Wir essen heute in einem Restaurant."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Rezeption",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Fragen Sie bitte im Hotel an der Rezeption."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "richtig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Habe ich das richtig verstanden?",
+   "Das ist richtig."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "riechen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Dieser Wein riecht gut."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "ruhig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich möchte ein ruhiges Zimmer."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Saft",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Möchtest du einen Apfelsaft?"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "sagen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sag mal, wie geht es dir denn?"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Salat",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Wie schmeckt dir der Salat?"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Salz",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Herr Ober, kann ich bitte Salz haben?"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Satz",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Dieser Satz ist sehr einfach."
+  ],
+  "sub": false,
+  "page": 22,
+  "edited": true
+ },
+ {
+  "de": "S-Bahn",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Ich nehme lieber die S-Bahn."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Schalter",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Gehen Sie bitte zum Schalter drei!"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "scheinen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Sonne scheint."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schicken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Bitte schicken Sie mir eine E-Mail."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Schild",
+  "art": "das",
+  "pl": "-er",
+  "ex": [
+   "Haben Sie nicht das Schild gesehen?"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Schinken",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Ich möchte gern ein Schinkenbrot."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schlafen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich schlafe meistens acht Stunden."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schlecht",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mir ist schlecht!",
+   "Sie sehen schlecht aus.",
+   "Wir haben schlechtes Wetter."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schließen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Bitte, schließen Sie die Tür."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "geschlossen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Bank hat am Samstag geschlossen."
+  ],
+  "sub": true,
+  "page": 22
+ },
+ {
+  "de": "Schluss",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich muss jetzt Schluss machen.",
+   "Zum Schluss gibt er uns allen die Hand."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Schlüssel",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Ich gebe Ihnen noch den Zimmerschlüssel."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schmecken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Schmeckt das gut?"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schnell",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er fährt schnell."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schon",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ist das Essen schon fertig?"
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schön",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Schönen Urlaub!",
+   "Das ist sehr schön."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Schrank",
+  "art": "der",
+  "pl": "-ä, e",
+  "ex": [
+   "Die Gläser stehen im Schrank."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "schreiben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er schreibt jeden Tag fünfzig E-Mails."
+  ],
+  "sub": false,
+  "page": 22
+ },
+ {
+  "de": "Schuh",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Zieh die Schuhe aus!"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Schule",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Meine Tochter geht schon in die Schule.",
+   "Die Schule ist gleich hier um die Ecke."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Schüler",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "In meinem Kurs sind acht Schülerinnen und fünf",
+   "Schüler."
+  ],
+  "sub": true,
+  "page": 23
+ },
+ {
+  "de": "schwer",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ist Ihr Gepäck sehr schwer?",
+   "Das ist eine schwere Arbeit."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Schwester",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Meine Schwester kommt am Dienstag."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "schwimmen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich schwimme jeden Tag einen Kilometer."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Schwimmbad",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Kommst du mit ins Schwimmbad?"
+  ],
+  "sub": true,
+  "page": 23
+ },
+ {
+  "de": "See",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Komm, wir fahren zum Starnberger See."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich kann dich nicht sehen.",
+   "Ich habe diesen Jungen schon einmal gesehen."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Sehenswürdigkeit",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Welche Sehenswürdigkeiten gibt es in Frankfurt?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sehr",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Danke sehr!",
+   "Das ist sehr schwer."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Herr Müller ist in seinem Zimmer.",
+   "Mir ist kalt.",
+   "Ich bin dreiundzwanzig."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "an sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Licht ist noch an."
+  ],
+  "sub": true,
+  "page": 23
+ },
+ {
+  "de": "auf sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Fenster ist noch auf."
+  ],
+  "sub": true,
+  "page": 23
+ },
+ {
+  "de": "weg sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Herr Meier ist schon weg."
+  ],
+  "sub": true,
+  "page": 23
+ },
+ {
+  "de": "zu sein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Tür ist zu."
+  ],
+  "sub": true,
+  "page": 23
+ },
+ {
+  "de": "seit",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich wohne seit drei Jahren in Köln."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "selbstständig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er ist selbstständig."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie müssen sich erst anmelden."
+  ],
+  "sub": false,
+  "page": 23,
+  "edited": true
+ },
+ {
+  "de": "sie",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie heißt sie?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Sie",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie heißen Sie, bitte?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sitzen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo sitzen Sie?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "so",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie müssen das so machen!",
+   "Fahren Sie bitte nicht so schnell!",
+   "Meine Frau ist so groß wie ich.",
+   "So, das war‘s/wär‘s!"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Sofa",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das Sofa ist neu."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sofort",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Bitte antworten Sie sofort."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Sohn",
+  "art": "der",
+  "pl": "-ö, e",
+  "ex": [
+   "Das ist Hans, mein Sohn."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sollen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Soll ich kommen?",
+   "Was soll ich mitbringen?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Sonne",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Die Sonne scheint."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "spät",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Es ist schon spät, ich muss gehen."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "später",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das können wir später machen."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Speisekarte",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Bringen Sie mir die Speisekarte, bitte."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "spielen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Kinder spielen draußen.",
+   "Spielen Sie Karten?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Sport",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich mache viel Sport."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Sprache",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Welche Sprachen sprichst du?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "sprechen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kann ich (mit) Herrn Klein sprechen?"
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Stadt",
+  "art": "die",
+  "pl": "-ä, e",
+  "ex": [
+   "Heidelberg ist eine alte Stadt."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "stehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich glaube es nicht, aber es steht in der Zeitung.",
+   "Der Bus steht schon an der Haltestelle."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "Stelle",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich habe eine neue Stelle."
+  ],
+  "sub": false,
+  "page": 23
+ },
+ {
+  "de": "stellen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Stell die Tasche rechts in die Ecke!"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Stock",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Unsere Wohnung liegt im ersten Stock."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Straße",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "In welcher Straße wohnen Sie?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Straßenbahn",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wo fährt die Straßenbahn ab?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "studieren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich studiere in Mainz."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Studium",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Das Studium beginnt im Oktober."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Student",
+  "art": "der",
+  "pl": "-en",
+  "ex": [
+   "Ich bin Studentin."
+  ],
+  "sub": true,
+  "page": 24
+ },
+ {
+  "de": "Stunde",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich bin in einer Stunde zurück."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "suchen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Suchst du etwas?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "tanzen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Tanzen Sie gern?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Tasche",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Ich habe die Schlüssel in der Tasche."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Taxi",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Es gibt heute keinen Bus mehr. Er fährt mit dem Taxi."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Tee",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich trinke morgens immer Tee."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Teil",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Lies bitte auch den zweiten Teil."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "telefonieren",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Darf ich mal telefonieren?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Telefon",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Haben Sie Telefon?"
+  ],
+  "sub": true,
+  "page": 24
+ },
+ {
+  "de": "Termin",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Am besten machen wir sofort einen Termin."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Test",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Der Test war einfach."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "teuer",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das ist mir zu teuer."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Text",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Lesen Sie bitte diesen Text."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Thema",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wir sprechen heute über das Thema „Essen und",
+   "Trinken“."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Ticket",
+  "art": "das",
+  "pl": "-s",
+  "ex": [
+   "Wie viel kostet das Ticket?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Tisch",
+  "art": "der",
+  "pl": "-e",
+  "ex": [
+   "Die Fotos liegen auf dem Tisch."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Tochter",
+  "art": "die",
+  "pl": "-ö",
+  "ex": [
+   "Das ist meine Tochter Katharina."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Toilette",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Wo ist die Toilette, bitte?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Tomate",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Die Tomate ist noch grün."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "tot",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sein Vater ist schon lange tot."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "(sich) treffen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich treffe in der Stadt einen Kollegen.",
+   "Wir treffen uns immer freitags."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Treppe",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Die Toilette? Die Treppe hoch und dann links."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "trinken",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Möchtest du etwas trinken?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "tschüss",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Junge Leute sagen meistens „tschüss!“ und nicht",
+   "„auf Wiedersehen“."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "tun",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich habe noch etwas zu tun.",
+   "Was tut Ihr Mann?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "über",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Gehen Sie hier über die Straße.",
+   "Er wohnt im zweiten Stock über Familie Meier.",
+   "Sind Sie über 18?"
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "übernachten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Du kannst bei mir übernachten."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "überweisen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sie können das Geld auch überweisen."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "Uhr",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Es ist vier Uhr."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "um",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er kommt um sieben Uhr.",
+   "Da kommt er gerade um die Ecke."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "umziehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Nächsten Monat ziehen wir um."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "und",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Peter und Helmut sind meine Söhne."
+  ],
+  "sub": false,
+  "page": 24
+ },
+ {
+  "de": "unser-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das ist unsere Lehrerin."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "unten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er wohnt ganz unten im Haus."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "unter",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Unter uns wohnt eine Familie mit drei Kindern."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Unterricht",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Wir haben Unterricht von 8.00 bis 12.00 Uhr."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "unterschreiben",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo muss ich unterschreiben?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Unterschrift",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Hier fehlt noch Ihre Unterschrift."
+  ],
+  "sub": true,
+  "page": 25
+ },
+ {
+  "de": "Urlaub",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Ich nehme im September Urlaub."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Vater",
+  "art": "der",
+  "pl": "-ä",
+  "ex": [
+   "Mein Vater ist Arbeiter."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "verboten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hier ist Rauchen verboten."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "verdienen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich verdiene 1.500 Euro im Monat."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Verein",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Es gibt einen neuen Sportverein in der Stadt."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "verheiratet",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin verheiratet und habe drei Kinder."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "verkaufen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Er verkauft sein altes Auto."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Verkäufer",
+  "art": "der",
+  "pl": "–",
+  "ex": [
+   "Meine Mutter ist Verkäuferin im Kaufhaus."
+  ],
+  "sub": true,
+  "page": 25
+ },
+ {
+  "de": "vermieten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Die Wohnung ist schon vermietet."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Vermieter",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Unser Vermieter heißt Huber. Er wohnt auch hier."
+  ],
+  "sub": true,
+  "page": 25
+ },
+ {
+  "de": "verstehen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Können Sie mich verstehen?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Verwandte",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Peter besucht seine Verwandten in Polen."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "viel",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Hier regnet es viel."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "vielleicht",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich komme vielleicht mit dem Bus."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "von",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Auto von Felix ist kaputt.",
+   "Er kommt gerade von Köln/von zu Hause."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "vor",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Termin war vor einer Stunde.",
+   "Das Auto steht vor der Tür."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Vorname",
+  "art": "der",
+  "pl": "-n",
+  "ex": [
+   "Ich heiße Müller, mein Vorname ist Eva."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Vorsicht",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Vorsicht! Da kommt ein Auto."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "(sich) vorstellen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir wollen uns kennenlernen. Können Sie sich bitte vorstellen?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Vorwahl",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Wie ist die Vorwahl von München?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "wandern",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir wandern um den Chiemsee."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "wann",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wann bist du fertig?",
+   "Wann kann ich Sie anrufen?",
+   "Wann sind Sie geboren?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "warten",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Können Sie ein paar Minuten warten?",
+   "Auf wen warten Sie?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "warum",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Warum kommt er nicht?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "was",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Was ist das?",
+   "Was möchten Sie?"
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "was für ein",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Was für eine Farbe möchten Sie?"
+  ],
+  "sub": false,
+  "page": 25,
+  "edited": true
+ },
+ {
+  "de": "(sich) waschen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo kann ich mir die Hände waschen?",
+   "Ich muss morgen waschen."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Wasser",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Ein Glas Wasser, bitte."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "weh tun",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich muss zum Arzt. Mein Bein tut weh."
+  ],
+  "sub": false,
+  "page": 25,
+  "edited": true
+ },
+ {
+  "de": "weiblich",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Kreuzen Sie bitte an: „weiblich“ oder „männlich“."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "Wein",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Nein danke, ich möchte keinen Wein."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "weit",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Zum Bahnhof ist es nicht weit."
+  ],
+  "sub": false,
+  "page": 25
+ },
+ {
+  "de": "weiter",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Bus fährt nicht weiter."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "welch-",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Welches Buch möchtest du?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Welt",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Es gibt viele Probleme auf der Welt."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wenig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich habe leider nur wenig verstanden.",
+   "Er verdient wenig."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wer",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wer ist das?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "werden",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Mein Sohn will Arzt werden."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Wetter",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wir hatten schlechtes Wetter."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wichtig",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Dieses Formular ist sehr wichtig."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wie",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie heißt du?",
+   "Er schreibt wie ein Kind.",
+   "Meine Frau ist so groß wie ich.",
+   "Wie soll ich das machen?",
+   "Wie groß ist die Wohnung?",
+   "Wie bitte?",
+   "Wie lange bist du schon hier?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wiederholen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Können Sie das bitte wiederholen?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Wiederhören",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Wir müssen jetzt Schluss machen.",
+   "Also auf Wiederhören!"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Wiedersehen",
+  "art": "das",
+  "pl": "",
+  "ex": [
+   "Auf Wiedersehen!"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wie viel",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wie viel Milch nehmen Sie?"
+  ],
+  "sub": false,
+  "page": 26,
+  "edited": true
+ },
+ {
+  "de": "willkommen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Herzlich willkommen!"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Wind",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Der Wind kommt aus Osten."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wir",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wir lernen Deutsch."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wissen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Weißt du, wie er heißt?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wo",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wo waren Sie im Urlaub?",
+   "Wo ist die Post?",
+   "Wo sind Sie geboren?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "woher",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Woher kommen Sie?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wohin",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wohin fährt dieser Bus?",
+   "Wohin wollen Sie am Wochenende?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "wohnen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich wohne in München."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Wohnung",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Seit wann haben Sie diese Wohnung?"
+  ],
+  "sub": true,
+  "page": 26
+ },
+ {
+  "de": "wollen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Wollen Sie einen Kaffee trinken?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Wort",
+  "art": "das",
+  "pl": "-ö, er/-e",
+  "ex": [
+   "Ich kenne das Wort nicht."
+  ],
+  "sub": false,
+  "page": 26,
+  "edited": true
+ },
+ {
+  "de": "wunderbar",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Das Essen schmeckt wunderbar."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "zahlen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Zahlen, bitte!"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Zeit",
+  "art": "die",
+  "pl": "",
+  "ex": [
+   "Ich habe heute keine Zeit."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "zurzeit",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Zurzeit habe ich sehr viel zu tun."
+  ],
+  "sub": true,
+  "page": 26
+ },
+ {
+  "de": "Zeitung",
+  "art": "die",
+  "pl": "-en",
+  "ex": [
+   "Ich lese gern Zeitung."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Zigarette",
+  "art": "die",
+  "pl": "-n",
+  "ex": [
+   "Wie teuer sind die Zigaretten?"
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Zimmer",
+  "art": "das",
+  "pl": "–",
+  "ex": [
+   "Das Zimmer ist groß.",
+   "Öffne im Schlafzimmer das Fenster, bitte!",
+   "Die Wohnung hat drei Zimmer.",
+   "Ich habe ein Zimmer bestellt."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "Zoll",
+  "art": "der",
+  "pl": "",
+  "ex": [
+   "Wir müssen noch durch den Zoll."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "zu",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Der Bus fährt zum Bahnhof.",
+   "Ich gehe zu Fuß.",
+   "Ich bin zu Hause."
+  ],
+  "sub": false,
+  "page": 26
+ },
+ {
+  "de": "zufrieden",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Ich bin mit der Wohnung zufrieden."
+  ],
+  "sub": false,
+  "page": 27
+ },
+ {
+  "de": "Zug",
+  "art": "der",
+  "pl": "-ü, e",
+  "ex": [
+   "Ich fahre gern mit dem Zug."
+  ],
+  "sub": false,
+  "page": 27
+ },
+ {
+  "de": "zurück",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Einmal Frankfurt und zurück.",
+   "Wann kommst du zurück?"
+  ],
+  "sub": false,
+  "page": 27
+ },
+ {
+  "de": "zusammen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Sollen wir zusammen essen gehen?",
+   "Das macht zusammen 2 Euro 80."
+  ],
+  "sub": false,
+  "page": 27
+ },
+ {
+  "de": "zwischen",
+  "art": "",
+  "pl": "",
+  "ex": [
+   "Heidelberg liegt zwischen Frankfurt und Stuttgart.",
+   "Zwischen 8 und 10 Uhr bin ich zu Hause."
+  ],
+  "sub": false,
+  "page": 27
+ }
+]

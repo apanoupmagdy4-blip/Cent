@@ -1,0 +1,23 @@
+{
+  "name": "Deutsch mit Abanoub",
+  "short_name": "Deutsch mit Abanoub",
+  "description": "تعلم الألمانية خطوة بخطوة من A0 إلى B2",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#101827",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
